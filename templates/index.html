@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Año Nuevo!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <img src="/static/santa.gif" alt="Santa Claus caminando" class="character santa-animation">
+    <img src="/static/reyes.gif" alt="Reyes Magos saludando" class="character reyes-animation">
+    <div class="container">
+        <div class="card">
+            <div class="header animate-in delay-1">✨ Rumbo al 2026 ✨</div>
+            
+            <h1 class="animate-in delay-2">¡Hola, {{ nombre }}!</h1>
+            
+            <div id="countdown-container" class="animate-in delay-3">
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <span class="label">Horas</span>
+                </div>
+                <div class="colon">:</div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <span class="label">Min</span>
+                </div>
+                <div class="colon">:</div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <span class="label">Seg</span>
+                </div>
+            </div>
+            <div id="new-year-message" class="hidden animate-in">¡FELIZ AÑO NUEVO! 🎆</div>
+
+            <p class="message animate-in delay-4">"{{ frase }}"</p>
+            <p class="wishes animate-in delay-5">Te deseo un año lleno de magia y nuevas oportunidades.</p>
+            
+            <button onclick="lanzarConfeti()" class="btn animate-in delay-6">¡Celebrar Ahora!</button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
